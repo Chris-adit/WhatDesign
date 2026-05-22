@@ -7,7 +7,7 @@ const testimonials = [
     content:
       "WhatDesign completely transformed our app experience. The new interface increased our user retention by 40% in just three months. Their attention to detail is unmatched.",
     avatar: "SC",
-    rating: 5,
+    rating: 4.6,
   },
   {
     name: "Marcus Rodriguez",
@@ -23,7 +23,7 @@ const testimonials = [
     content:
       "The design system WhatDesign built for us has saved our team hundreds of hours. Consistent, scalable, and gorgeous — exactly what we needed to scale our platform.",
     avatar: "EN",
-    rating: 5,
+    rating: 4,
   },
   {
     name: "David Park",
@@ -41,7 +41,7 @@ export default function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="relative overflow-hidden bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 py-24 lg:py-32"
+      className="relative overflow-hidden bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-700 py-24 lg:py-16"
     >
       {/* Background decorations */}
       <div className="pointer-events-none absolute inset-0">
@@ -56,8 +56,7 @@ export default function Testimonials() {
             Testimonials
           </span>
           <h2 className="text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
-            Loved by teams{" "}
-            <span className="text-indigo-200">everywhere</span>
+            Loved by teams <span className="text-indigo-200">everywhere</span>
           </h2>
           <p className="mt-5 text-lg text-indigo-100/80">
             Don&apos;t just take our word for it — hear from the teams
