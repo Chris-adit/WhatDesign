@@ -8,7 +8,7 @@ export default function Hero() {
         <div className="absolute left-1/2 top-1/3 h-32 w-32 -translate-x-1/2 rounded-full bg-indigo-200/20 blur-2xl" />
       </div>
 
-      <div className="relative mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-32">
+      <div className="relative mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-8">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           {/* Text Content */}
           <div className="space-y-8">
@@ -30,8 +30,8 @@ export default function Hero() {
 
             <p className="max-w-lg text-lg leading-relaxed text-slate-500">
               WhatDesign is a creative studio specializing in crafting stunning
-              mobile app interfaces, web experiences, and brand identities that
-              turn your vision into pixel-perfect reality.
+              mobile app interfaces that turn your vision into pixel-perfect
+              reality.
             </p>
 
             <div className="flex flex-col gap-4 sm:flex-row">
@@ -67,7 +67,7 @@ export default function Hero() {
               {[
                 { value: "150+", label: "Projects Delivered" },
                 { value: "50+", label: "Happy Clients" },
-                { value: "5★", label: "Average Rating" },
+                { value: "4.6★", label: "Average Rating" },
               ].map((stat) => (
                 <div key={stat.label} className="space-y-1">
                   <div className="text-2xl font-bold text-slate-900">
