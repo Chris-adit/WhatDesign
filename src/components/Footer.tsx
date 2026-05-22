@@ -1,20 +1,13 @@
 export default function Footer() {
   const footerLinks = {
-    Services: [
-      "Mobile App Design",
-      "Web Design",
-      "Brand Identity",
-      "UI/UX Strategy",
-      "Motion Design",
-    ],
-    Company: ["About Us", "Our Team", "Careers", "Blog", "Press Kit"],
+    Company: ["About Us", "Services", "Our Team", "Careers"],
     Support: ["Contact Us", "FAQ", "Privacy Policy", "Terms of Service"],
   };
 
   return (
     <footer className="bg-slate-900 pt-16 text-slate-400">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <div className="grid gap-12 pb-12 lg:grid-cols-4">
+        <div className="grid gap-12 pb-12 lg:grid-cols-3">
           {/* Brand Column */}
           <div className="space-y-4">
             <a href="#" className="flex items-center gap-2">
@@ -30,7 +23,7 @@ export default function Footer() {
               beautiful, functional products.
             </p>
             {/* Social Links */}
-            <div className="flex gap-3 pt-2">
+            {/* <div className="flex gap-3 pt-2">
               {["Dribbble", "Behance", "Twitter", "LinkedIn"].map((social) => (
                 <a
                   key={social}
@@ -41,7 +34,7 @@ export default function Footer() {
                   {social[0]}
                 </a>
               ))}
-            </div>
+            </div> */}
           </div>
 
           {/* Link Columns */}
@@ -67,13 +60,15 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="flex flex-col items-center justify-between gap-4 border-t border-slate-800 py-8 sm:flex-row">
-          <p className="text-sm text-slate-500">
-            &copy; {new Date().getFullYear()} WhatDesign. All rights reserved.
-          </p>
-          <p className="text-sm text-slate-500">
-            Designed with ❤️ by WhatDesign Team
-          </p>
+        <div className="flex flex-col items-center justify-center gap-4 border-t border-slate-800 py-8 sm:flex-row">
+          <div className="space-y-2 text-center">
+            <p className="text-sm text-slate-500">
+              &copy; {new Date().getFullYear()} WhatDesign. All rights reserved.
+            </p>
+            <p className="text-sm text-slate-500">
+              Designed by WhatDesign Team
+            </p>
+          </div>
         </div>
       </div>
     </footer>
