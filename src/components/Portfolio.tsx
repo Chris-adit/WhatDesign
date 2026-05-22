@@ -30,10 +30,7 @@ const projects = [
 
 export default function Portfolio() {
   return (
-    <section
-      id="portfolio"
-      className="relative bg-slate-50 py-24 lg:py-32"
-    >
+    <section id="portfolio" className="relative bg-slate-50 py-24 lg:py-16">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Section Header */}
         <div className="mx-auto mb-16 max-w-2xl text-center">
@@ -80,9 +77,7 @@ export default function Portfolio() {
 
               {/* Content */}
               <div
-                className={`space-y-6 ${
-                  index % 2 !== 0 ? "lg:order-1" : ""
-                }`}
+                className={`space-y-6 ${index % 2 !== 0 ? "lg:order-1" : ""}`}
               >
                 <div className="inline-flex items-center gap-2">
                   <span
